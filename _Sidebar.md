@@ -1,1 +1,1 @@
-Monads
+[Monads](https://github.com/vodich/flib/wiki/monads "Monads")
