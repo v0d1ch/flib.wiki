@@ -21,8 +21,23 @@ Just and Nothing have the following properties
   binds the function to Maybe value
 
   ```
-  function somefn(x){return x + 1}
-  Maybe(1).bind(somefunction).val() -> 2
+  function add1(x){return x + 1}
+  Maybe(1).bind(add1).val() -> 2
+  ```
+  You can also bind multiple functions
+  ```
+  Maybe(1)
+    .bind(add1)
+    .bind(otherfunction)
+    .bind(thirdfunction)
+    .val()
+  ```
+  and combine bind and maybe
+  ```
+  F.Maybe('flib)
+   .bind(toUpper)
+   .maybe('No name', F.id) -> FLIB
+
   ```
 
 - ####maybe
@@ -34,8 +49,8 @@ Just and Nothing have the following properties
   ```
   F.Maybe(null).maybe('No name',F.id); -> returns No name
   F.Maybe('flib').maybe('No name',F.id); -> returns flib
+  F.Maybe(1).maybe('No value',add1); -> returns 2
   ```
-
 
 - ####hasValue
   Bool - checks if there is a value in Maybe
