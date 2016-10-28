@@ -5,7 +5,7 @@ Maybe Monad implementation consists of *Just* and *Nothing*. If you pass undefin
 Maybe(null).toString()  -> Nothing
 Maybe(1).toString()     -> Just
 ```
-####Functions
+####Properties
 
 Just and Nothing have the following properties
 
