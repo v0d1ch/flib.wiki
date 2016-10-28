@@ -7,7 +7,7 @@ Maybe(1).toString()     -> Just
 ```
 ####Functions
 
-Just and Nothing have the following functions available
+Just and Nothing have the following properties
 
 - ####val
 
