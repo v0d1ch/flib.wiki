@@ -39,6 +39,10 @@ Just and Nothing have the following properties
 
 - ####hasValue
   Bool - checks if there is a value in Maybe
+  ```
+  F.Maybe(1).hasValue() -> true
+  F.Maybe(null).hasValue() -> false
+  ```
 
 - ####toString
   prints Just or Nothing
