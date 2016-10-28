@@ -1,42 +1,17 @@
 #Monads
 ###Maybe
+Maybe Monad implementation consists of *Just* and *Nothing*. If you pass undefined or null to Maybe constructor you get a Nothing object - else you get Just. 
 ```
-//Maybe monad implementation
- var a = {
-     'key1':'a',
-     'key2':'b'
- };
+Maybe(null).toString()  -> Nothing
+Maybe(1).toString()     -> Just
+```
+####Functions
 
- var b = F.Maybe(a.key2);
- b.hasValue(); // -> true
+Just and Nothing have the following functions available
 
- // -> extract value, prints 'b'
- console.log(b.val()) 
-
- var c = F.Maybe(a.key3);
-
- // -> prints false , key3 does not exist in object a
- console.log(c.hasValue()); 
-
- var d = 'flib';
- function toUpper(x){return x.toUpperCase();}
-
- var e = F.Maybe(d)
- .bind(toUpper)
- .maybe('No name', F.id);
-
- // -> bind value to function, set default value, use Identity instead of anonimous function,  prints 'FLIB'
- console.log(e); 
-
- var f = F.Maybe(null).maybe('No name',F.id);
-
- // -> set default value , prints 'No name'
- console.log(f); 
-
- //fmap -> accepts M a or just a and returns M b
- //fmap :: f -> M a -> M b
-
- // -> map function to value, value doesen't have to be Monadic,  prints 'NO NAME'
- console.log(F.fmap(toUpper,F.Maybe(f)).val()); 
+- val - extracts the value out of Maybe  ```Maybe(1).val() -> 1```
+- bind - binds the function to Maybe value ```Maybe(1).bind(somefunction)```
+- hasValue - Bool - checks if there is a value in Maybe
+- toString - prints Just or Nothing
 
 ```
