@@ -19,7 +19,7 @@ Just and Nothing have the following properties
 
   ```
   function somefn(x){return x + 1}
-  Maybe(1).bind(somefunction) -> 2
+  Maybe(1).bind(somefunction).val() -> 2
   ```
 
 - ####maybe
