@@ -1,1 +1,1 @@
-[Monads](https://github.com/vodich/flib/wiki/monads "Monads")
+![haskell](http://www.josetteorama.com/wp-content/uploads/2010/09/haskell_logo-250x157.jpg)
