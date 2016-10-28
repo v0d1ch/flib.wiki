@@ -18,7 +18,8 @@ Just and Nothing have the following properties
   binds the function to Maybe value
 
   ```
-  Maybe(1).bind(somefunction)
+  function somefn(x){return x + 1}
+  Maybe(1).bind(somefunction) -> 2
   ```
 
 - ####maybe
