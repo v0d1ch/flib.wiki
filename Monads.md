@@ -9,9 +9,36 @@ Maybe(1).toString()     -> Just
 
 Just and Nothing have the following functions available
 
-- val - extracts the value out of Maybe  ```Maybe(1).val() -> 1```
-- bind - binds the function to Maybe value ```Maybe(1).bind(somefunction)```
-- hasValue - Bool - checks if there is a value in Maybe
-- toString - prints Just or Nothing
+- ####val
 
-```
+  extracts the value out of Maybe  ```Maybe(1).val() -> 1```
+
+- ####bind
+
+  binds the function to Maybe value
+
+  ```
+  Maybe(1).bind(somefunction)
+  ```
+
+- ####maybe
+
+  first argument is default value and second is the function.
+  You can assign default value in case you get a nothing and you can provide
+  additional functions to operate on value or just Identity function that spits out the same value.
+
+  ```
+  F.Maybe(null).maybe('No name',F.id); -> returns No name
+  ```
+
+  ```
+  F.Maybe('flib').maybe('No name',F.id); -> returns flib
+  ```
+
+
+- ####hasValue
+  Bool - checks if there is a value in Maybe
+
+- ####toString
+  prints Just or Nothing
+
