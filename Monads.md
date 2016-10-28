@@ -11,7 +11,10 @@ Just and Nothing have the following properties
 
 - ####val
 
-  extracts the value out of Maybe  ```Maybe(1).val() -> 1```
+  extracts the value out of Maybe  
+  ```
+  Maybe(1).val() -> 1
+  ```
 
 - ####bind
 
@@ -30,9 +33,6 @@ Just and Nothing have the following properties
 
   ```
   F.Maybe(null).maybe('No name',F.id); -> returns No name
-  ```
-
-  ```
   F.Maybe('flib').maybe('No name',F.id); -> returns flib
   ```
 
@@ -46,4 +46,8 @@ Just and Nothing have the following properties
 
 - ####toString
   prints Just or Nothing
+  ```
+  F.Maybe(1).toString() -> Just
+  F.maybe(null).toString -> Nothing
+  ```
 
