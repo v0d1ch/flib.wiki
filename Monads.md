@@ -1,22 +1,22 @@
-#Monads
-###Maybe
+# Monads
+### Maybe
 Maybe Monad implementation consists of *Just* and *Nothing*. If you pass undefined or null to Maybe constructor you get a Nothing object - else you get Just. 
 ```
 F.Maybe(null).toString()  -> Nothing
 F.Maybe(1).toString()     -> Just
 ```
-####Properties
+#### Properties
 
 Just and Nothing have the following properties
 
-- ####val
+- #### val
 
   extracts the value out of Maybe  
   ```
   F.Maybe(1).val() -> 1
   ```
 
-- ####bind
+- #### bind
 
   binds the function to Maybe value
 
@@ -40,7 +40,7 @@ Just and Nothing have the following properties
 
   ```
 
-- ####maybe
+- #### maybe
 
   first argument is default value and second is the function.
   You can assign default value in case you get a nothing and you can provide
@@ -52,14 +52,14 @@ Just and Nothing have the following properties
   F.Maybe(1).maybe('No value',add1); -> returns 2
   ```
 
-- ####hasValue
+- #### hasValue
   Bool - checks if there is a value in Maybe
   ```
   F.Maybe(1).hasValue() -> true
   F.Maybe(null).hasValue() -> false
   ```
 
-- ####toString
+- #### toString
   prints Just or Nothing
   ```
   F.Maybe(1).toString() -> Just
